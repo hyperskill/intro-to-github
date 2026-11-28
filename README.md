@@ -1,4 +1,4 @@
-# intro-to-github-from-bgpears
+# intro-to-github-from-bgpear
 This is a demo repository to practice using GitHub.
 
 It has two files in the **Code** tab:
