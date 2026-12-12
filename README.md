@@ -1,4 +1,5 @@
 Edited README.md
+Edited for hyperskill task
 # intro-to-github
 This is a demo repository to practice using GitHub.
 
