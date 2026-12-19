@@ -14,3 +14,8 @@ The **Pull requests** tab contains proposals to make some changes in the files l
 You can create an *Issue* or make a *Pull request (PR)* to contribute to the project.
 
 If you want to propose some changes to this repo, you may *fork* it, modify the content, and create *PR*. A *fork* is just a copy that allows you to change the content without affection the original project.
+
+
+## Notes on forks and branches
+
+A *fork* is a personal copy of someone else's repository. You can create a *branch* in your fork to work on changes safely, and then open a *pull request* to propose those changes to the original repository.
