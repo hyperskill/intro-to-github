@@ -1,7 +1,9 @@
-# intro-to-github
+# intro-to-github <img width="1520" height="861" alt="image" src="https://github.com/user-attachments/assets/98e533e3-64ef-4ef3-9671-b1d8935b43db" />
+
 This is a demo repository to practice using GitHub.
 
 It has two files in the **Code** tab:
+
 - **README.md** is a file that describes this repo (you are currently reading it)
 - **.gitignore** is a file that specifies which files and directories must be ignored by Git
 
