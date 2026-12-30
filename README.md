@@ -1,16 +1,23 @@
-# intro-to-github
-This is a demo repository to practice using GitHub.
+# Intro to GitHub
 
-It has two files in the **Code** tab:
-- **README.md** is a file that describes this repo (you are currently reading it)
-- **.gitignore** is a file that specifies which files and directories must be ignored by Git
+This is a demo repository designed to help beginners practice using GitHub and understand its core features.
 
-You cannot directly modify files in this repo because you are not a *collaborator*.
+The repository contains two files in the **Code** tab:
 
-The **Issues** tab is used to discuss ideas, enhancements, bugs, questions, and so on. They are grouped by *Open* and *Closed*.
+- **README.md** – Provides an overview and description of this repository (the file you are currently reading).
+- **.gitignore** – Specifies which files and directories Git should ignore when tracking changes.
 
-The **Pull requests** tab contains proposals to make some changes in the files located in the repository. Repo's owners may review a request and put your changes if they look good.
+Since you are not a *collaborator* on this repository, you cannot directly modify its contents.
 
-You can create an *Issue* or make a *Pull request (PR)* to contribute to the project.
+The **Issues** tab allows users to discuss ideas, suggest improvements, report bugs, ask questions, and share feedback. Issues are organized into two categories: *Open* and *Closed*.
 
-If you want to propose some changes to this repo, you may *fork* it, modify the content, and create *PR*. A *fork* is just a copy that allows you to change the content without affection the original project.
+The **Pull requests** tab contains proposed changes submitted by contributors. Repository owners can review these proposals and decide whether to merge the changes into the original project.
+
+There are two common ways to contribute to this project:
+
+- Create an **Issue** to report a problem, ask a question, or suggest an improvement.
+- Submit a **Pull Request (PR)** to propose changes to the repository.
+
+If you want to modify the repository without being a collaborator, you can create a *fork*, make your changes in your own copy, and then submit a pull request for review.
+
+A **fork** is an independent copy of a repository that allows you to experiment, make changes, and contribute to the original project without directly affecting it.
